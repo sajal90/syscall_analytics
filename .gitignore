@@ -1,0 +1,3 @@
+*.db
+demo_proc.txt
+__pycache__/
